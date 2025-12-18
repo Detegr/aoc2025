@@ -8,8 +8,8 @@ $ 2,3
 $ 7,3
 FloodPoint ← [1 2]
 
-&fras"../inputs/9" ◌
-FloodPoint ← [100 100]
+# &fras"../inputs/9" ◌
+# FloodPoint ← [100 100]
 
 ⋕°csv
 
@@ -72,5 +72,4 @@ Star₂ ← (
   $Star₂ /↥/↥ # Get the largest rectangle
 )
 
-⊃
-tar₁ Star₂
+⊃Star₁ Star₂
